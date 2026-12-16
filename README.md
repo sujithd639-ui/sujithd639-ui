@@ -30,6 +30,17 @@ create clean, reliable applications.
 | .NET / ASP.NET Core | Entity Framework | GitHub |
 | REST APIs | LINQ | Visual Studio |
 
+## Profile Stats
+
+<div align="center">
+
+[![Followers](https://img.shields.io/github/followers/sujithd639-ui?style=for-the-badge&logo=github&label=Followers&color=181717)](https://github.com/sujithd639-ui?tab=followers)
+[![Following](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fsujithd639-ui&query=%24.following&label=Following&color=181717&logo=github&style=for-the-badge)](https://github.com/sujithd639-ui?tab=following)
+[![Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fsujithd639-ui&query=%24.public_repos&label=Repositories&color=512BD4&logo=github&style=for-the-badge)](https://github.com/sujithd639-ui?tab=repositories)
+[![Gists](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fsujithd639-ui&query=%24.public_gists&label=Gists&color=239120&logo=github&style=for-the-badge)](https://gist.github.com/sujithd639-ui)
+
+</div>
+
 ## Featured Projects
 
 My public project portfolio is growing. The next featured projects will include:
