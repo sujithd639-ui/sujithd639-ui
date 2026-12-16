@@ -2,9 +2,10 @@
 
 # Hi, I'm Sujith D
 
-### Software Developer · C# & .NET
+### Software Developer · C# · .NET
 
-I build modern, reliable web applications and continuously improve my craft.
+I build practical software, improve systems step by step, and keep learning how to
+create clean, reliable applications.
 
 [![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)](https://dotnet.microsoft.com/)
 [![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
@@ -15,11 +16,11 @@ I build modern, reliable web applications and continuously improve my craft.
 
 ## About Me
 
-- 💻 Developing practical software with C# and the .NET ecosystem
-- 🌐 Building web applications and REST APIs
-- 🗄️ Working with SQL Server and Entity Framework
-- 🌱 Learning clean architecture, testing, and scalable system design
-- 🤝 Open to collaboration, learning, and meaningful projects
+- Developing practical applications with C# and the .NET ecosystem
+- Building web applications and REST APIs
+- Designing data access with SQL Server and Entity Framework
+- Applying clean architecture and testable design principles
+- Open to collaboration and meaningful software projects
 
 ## Tech Stack
 
@@ -31,7 +32,13 @@ I build modern, reliable web applications and continuously improve my craft.
 
 ## Featured Projects
 
-I’m currently building my project portfolio. Strong showcases will include a clear README, screenshots, setup instructions, tests, and deployment details.
+My public project portfolio is growing. The next featured projects will include:
+
+- Clear setup and usage instructions
+- Screenshots or demonstrations
+- Automated tests
+- Deployment information
+- A focused technical summary of the problem and solution
 
 ## GitHub Overview
 
@@ -39,6 +46,7 @@ I’m currently building my project portfolio. Strong showcases will include a c
 
 <img src="https://github-readme-stats.vercel.app/api?username=sujithd639-ui&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujithd639-ui&layout=compact&theme=tokyonight&hide_border=true" alt="Top programming languages" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sujithd639-ui&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
