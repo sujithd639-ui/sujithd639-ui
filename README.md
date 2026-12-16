@@ -31,11 +31,7 @@ I build modern, reliable web applications and continuously improve my craft.
 
 ## Featured Projects
 
-> Add links to your strongest repositories here. A project is stronger when it includes a clear README, screenshots, setup instructions, tests, and deployment details.
-
-- **Project Name** — A short description of the problem it solves and the technologies used.
-- **Project Name** — A short description of the problem it solves and the technologies used.
-- **Project Name** — A short description of the problem it solves and the technologies used.
+I’m currently building my project portfolio. Strong showcases will include a clear README, screenshots, setup instructions, tests, and deployment details.
 
 ## GitHub Overview
 
